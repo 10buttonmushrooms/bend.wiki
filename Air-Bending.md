@@ -51,6 +51,12 @@ Create an imploding gust of air that deals damage and knocks back targets. You c
 > Left click to activate.
 
 
+### AirScooter
+AirScooter is a fast means of transportation. It can be used to escape from enemies or confuse them by using air scooter around them.
+
+> Jump and left click while in the air to activate.
+
+
 ### Tornado
 Tornado is one of the most versatile airbending techniques. It creates a swirling vortex of wind capable of displacing and disorienting your opponents. Skilled benders can also use it to scale even the most treacherous terrain.
 
